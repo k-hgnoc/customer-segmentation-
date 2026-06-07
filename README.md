@@ -3,13 +3,12 @@
 Phân khúc khách hàng sử dụng RFM Analysis + KMeans Clustering.
 
 ## Cấu trúc project
-CUSTOMER SEGMENTATION/
-├── data/
-│   └── archive/          # Dữ liệu gốc (không được commit)
+customer-segmentation/
 ├── src/
 │   ├── customer_segmentation_pipeline.py
-│   ├── dashboard.py
-│   └── output_charts/    # Biểu đồ sinh ra
+│   └── dashboard.py
+├── .gitignore
+├── README.md
 └── requirements.txt
 
 ## Cài đặt
